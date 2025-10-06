@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Embedded Excel Sheet</title>
+        <style>
+            body {
+                      background: #f4f4f4;
+                            margin: 0;
+                                  display: flex;
+                                        align-items: center;
+                                              justify-content: center;
+                                                    height: 100vh;
+            }
+                iframe {
+                          width: 90%;
+                                max-width: 1000px;
+                                      height: 80vh;
+                                            border: none;
+                                                  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+                                                        border-radius: 8px;
+                }
+                  </style>
+                  </head>
+                  <body>
+                    <iframe
+                        src="https://onedrive.live.com/embed?resid=9ca5b8ccb46314c3&authkey=&em=2&wdAllowInteractivity=False&wdHideGridlines=True&wdHideHeaders=True&wdDownloadButton=True"
+                            allowfullscreen>
+                              </iframe>
+                              </body>
+                              </html>
+                }
+            }
